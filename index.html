@@ -342,4 +342,299 @@
         @media (max-width: 600px) {
             h1 { font-size: 2.5rem; }
             h2 { font-size: 1.2rem; }
-            .
+            .container { padding: 1.25rem; }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <header>
+            <img src="profile.jpg" alt="Dobrosav Vlašković" class="profile-img">
+            <h1>Dobrosav Vlašković</h1>
+            <h2>Backend &amp; Full-Stack Software Engineer</h2>
+            <p class="tagline">"Focused on clean API design, high-concurrency architectures, and practical developer tooling."</p>
+
+            <div class="social-links">
+                <a href="https://github.com/Dobrosav" target="_blank" rel="noopener noreferrer" aria-label="GitHub"><i class="fab fa-github"></i></a>
+                <a href="https://www.linkedin.com/in/dobrosav-vlaskovic-239965212/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><i class="fab fa-linkedin"></i></a>
+                <a href="mailto:vlaskovic.dodo@gmail.com" aria-label="Email"><i class="fas fa-envelope"></i></a>
+                <span class="location-badge"><i class="fas fa-map-marker-alt"></i> Belgrade, Serbia</span>
+            </div>
+
+            <div class="action-buttons">
+                <a href="Dobrosav_Vlašković_Resume.pdf" target="_blank" class="btn-download">
+                    <i class="fas fa-file-pdf"></i> Download CV
+                </a>
+            </div>
+        </header>
+
+        <section id="about">
+            <h3><i class="fas fa-terminal"></i> Profile</h3>
+
+            <div class="terminal-window">
+                <div class="terminal-header">
+                    <div class="terminal-button close"></div>
+                    <div class="terminal-button minimize"></div>
+                    <div class="terminal-button maximize"></div>
+                    <div class="terminal-title">bash - dobrosav@backend-server:~</div>
+                </div>
+                <div class="terminal-body">
+                    <div><span class="terminal-prompt">dobrosav@backend-server:~$</span> <span class="terminal-command">cat profile.txt</span></div>
+                    <br>
+                    <div class="terminal-text"><span id="typed-text">Backend &amp; Full-Stack Software Engineer with 4 years of production experience designing, integrating, and modernizing high-reliability systems. Strong background in Java (Spring Boot, Quarkus), C# (.NET), and TypeScript (NestJS), with a focus on clean API design, concurrency, event-driven architectures, and automated testing. Comfortable navigating both greenfield services and complex legacy codebases from architecture through Dockerized CI/CD pipelines.</span><span class="cursor">&nbsp;</span></div>
+                </div>
+            </div>
+        </section>
+
+        <section id="metrics">
+            <h3><i class="fas fa-chart-line"></i> Impact By The Numbers</h3>
+            <div class="metrics-grid">
+                <div class="metric-card">
+                    <div class="metric-number" data-target="500" data-suffix="k+">500k+</div>
+                    <div class="metric-label">Daily Calls Processed</div>
+                </div>
+                <div class="metric-card">
+                    <div class="metric-number" data-target="50" data-suffix=" ms">50 ms</div>
+                    <div class="metric-label">Avg Response Time</div>
+                </div>
+                <div class="metric-card">
+                    <div class="metric-number" data-target="85" data-suffix="%">85%</div>
+                    <div class="metric-label">JUnit Test Coverage</div>
+                </div>
+            </div>
+        </section>
+
+        <section id="experience">
+            <h3><i class="fas fa-briefcase"></i> Experience</h3>
+
+            <div class="timeline-item">
+                <div class="timeline-header">
+                    <span class="timeline-title">Yettel Srbija</span>
+                    <span class="timeline-date">2022 - 2026</span>
+                </div>
+                <div class="timeline-subtitle">Software Engineer</div>
+                <ul>
+                    <li>Modernized the company's voice-bot platform, processing &gt;500k calls daily with an average response time of 50 ms.</li>
+                    <li>Engineered robust RESTful APIs in Spring Boot and integrated them across five internal engineering teams.</li>
+                    <li>Refactored legacy PHP/Java services into Spring Boot, introduced JUnit coverage &gt;85%, and cut mean time-to-repair by 30%.</li>
+                    <li>Defined database schemas, wrote comprehensive technical documentation, and mentored junior engineers.</li>
+                </ul>
+            </div>
+
+            <div class="timeline-item">
+                <div class="timeline-header">
+                    <span class="timeline-title">University of Illinois at Urbana-Champaign</span>
+                    <span class="timeline-date">2021 - 2022</span>
+                </div>
+                <div class="timeline-subtitle">Research Associate</div>
+                <ul>
+                    <li>Automated pull-request status checks with Java, Maven, and Selenium, reducing feedback cycles from hours to minutes.</li>
+                    <li>Performed large-scale web scraping (10k+ data points) and configured GitHub Actions workflows for reproducible OSS experiments.</li>
+                </ul>
+            </div>
+
+            <div class="timeline-item">
+                <div class="timeline-header">
+                    <span class="timeline-title">Association "SHIFT"</span>
+                    <span class="timeline-date">2018 - 2022</span>
+                </div>
+                <div class="timeline-subtitle">Web Designer / Developer &amp; Trainer</div>
+                <ul>
+                    <li>Built accessible websites and a custom Text-to-Speech tool; applied SEO strategies that doubled portal traffic.</li>
+                    <li>Organized and taught Web Development courses to 40+ participants.</li>
+                </ul>
+            </div>
+        </section>
+
+        <section id="projects">
+            <h3><i class="fas fa-code-branch"></i> Featured Projects</h3>
+            <div class="projects-grid">
+                <div class="card">
+                    <div class="card-header">
+                        <h4><a href="https://github.com/Dobrosav/restless" target="_blank" rel="noopener noreferrer">restless</a></h4>
+                        <a href="https://github.com/Dobrosav/restless" target="_blank" rel="noopener noreferrer" class="card-repo-link" aria-label="restless GitHub Repository"><i class="fab fa-github"></i></a>
+                    </div>
+                    <p>Fast, local-first desktop API client and open-source Postman alternative featuring REST &amp; gRPC support, a built-in Load Tester, DevTools suite, and Git-native collections.</p>
+                    <div class="tech-stack">
+                        <span class="tech-tag">Electron</span>
+                        <span class="tech-tag">React</span>
+                        <span class="tech-tag">TypeScript</span>
+                        <span class="tech-tag">gRPC</span>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <div class="card-header">
+                        <h4><a href="https://github.com/Dobrosav/ReserveCore" target="_blank" rel="noopener noreferrer">ReserveCore</a></h4>
+                        <a href="https://github.com/Dobrosav/ReserveCore" target="_blank" rel="noopener noreferrer" class="card-repo-link" aria-label="ReserveCore GitHub Repository"><i class="fab fa-github"></i></a>
+                    </div>
+                    <p>Concurrency-safe booking and availability REST API with pessimistic row locking, Idempotency-Key handling with background cleanup, UTC slot calculation, JWT auth, and OpenAPI/Scalar docs.</p>
+                    <div class="tech-stack">
+                        <span class="tech-tag">C#</span>
+                        <span class="tech-tag">ASP.NET Core</span>
+                        <span class="tech-tag">EF Core</span>
+                        <span class="tech-tag">MySQL</span>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <div class="card-header">
+                        <h4><a href="https://github.com/Dobrosav/bank-account-service" target="_blank" rel="noopener noreferrer">bank-account-service</a></h4>
+                        <a href="https://github.com/Dobrosav/bank-account-service" target="_blank" rel="noopener noreferrer" class="card-repo-link" aria-label="bank-account-service GitHub Repository"><i class="fab fa-github"></i></a>
+                    </div>
+                    <p>Multi-module banking backend for account management and transfers paired with an event-driven notification microservice, Docker setups, integration tests, and CI/CD deployment.</p>
+                    <div class="tech-stack">
+                        <span class="tech-tag">Java</span>
+                        <span class="tech-tag">Spring Boot</span>
+                        <span class="tech-tag">Kafka</span>
+                        <span class="tech-tag">Docker</span>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <div class="card-header">
+                        <h4><a href="https://github.com/Dobrosav/chronos-api" target="_blank" rel="noopener noreferrer">chronos-api</a></h4>
+                        <a href="https://github.com/Dobrosav/chronos-api" target="_blank" rel="noopener noreferrer" class="card-repo-link" aria-label="chronos-api GitHub Repository"><i class="fab fa-github"></i></a>
+                    </div>
+                    <p>REST API for cataloging watch brands, models, and personal collections with JVM and GraalVM native Docker builds, OpenAPI documentation, and automated CI tests.</p>
+                    <div class="tech-stack">
+                        <span class="tech-tag">Java</span>
+                        <span class="tech-tag">Quarkus</span>
+                        <span class="tech-tag">GraalVM</span>
+                        <span class="tech-tag">Docker</span>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <div class="card-header">
+                        <h4><a href="https://github.com/Dobrosav/expense-tracker" target="_blank" rel="noopener noreferrer">expense-tracker</a></h4>
+                        <a href="https://github.com/Dobrosav/expense-tracker" target="_blank" rel="noopener noreferrer" class="card-repo-link" aria-label="expense-tracker GitHub Repository"><i class="fab fa-github"></i></a>
+                    </div>
+                    <p>Personal expense tracker REST API featuring JWT authentication, bcrypt password hashing, DTO validation, unit &amp; E2E Jest tests, and Dockerized MySQL.</p>
+                    <div class="tech-stack">
+                        <span class="tech-tag">TypeScript</span>
+                        <span class="tech-tag">NestJS</span>
+                        <span class="tech-tag">MySQL</span>
+                        <span class="tech-tag">Jest</span>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <div class="card-header">
+                        <h4><a href="https://github.com/Dobrosav/json2openapi-llm" target="_blank" rel="noopener noreferrer">json2openapi-llm</a></h4>
+                        <a href="https://github.com/Dobrosav/json2openapi-llm" target="_blank" rel="noopener noreferrer" class="card-repo-link" aria-label="json2openapi-llm GitHub Repository"><i class="fab fa-github"></i></a>
+                    </div>
+                    <p>Generating OpenAPI 3.0 YAML specs from JSON: benchmarks Ollama LLM prompting (Few-Shot, CoT, CoVe) against a fine-tuned CodeT5-small transformer model.</p>
+                    <div class="tech-stack">
+                        <span class="tech-tag">Python</span>
+                        <span class="tech-tag">Ollama</span>
+                        <span class="tech-tag">CodeT5</span>
+                        <span class="tech-tag">OpenAPI</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="skills">
+            <h3><i class="fas fa-layer-group"></i> Technical Arsenal</h3>
+            <div class="skills-container">
+                <div class="skill-category">
+                    <h4>Backend &amp; Languages</h4>
+                    <p>Java, Spring Boot, Quarkus, C#, ASP.NET Core, TypeScript, NestJS, Python, REST, SOAP, gRPC</p>
+                </div>
+                <div class="skill-category">
+                    <h4>Databases &amp; Messaging</h4>
+                    <p>PostgreSQL, MySQL, Oracle, MongoDB, Redis, Apache Kafka, Hibernate/JPA, EF Core</p>
+                </div>
+                <div class="skill-category">
+                    <h4>Frontend &amp; Desktop</h4>
+                    <p>React, Electron, Angular, Android (Java/XML), HTML/CSS</p>
+                </div>
+                <div class="skill-category">
+                    <h4>DevOps &amp; Quality</h4>
+                    <p>Docker, Docker Compose, GitHub Actions CI/CD, Linux, Maven, JUnit, xUnit, Jest, OpenAPI, Legacy Refactoring</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="personal">
+            <h3><i class="fas fa-compass"></i> Beyond the Code</h3>
+            <p>When I'm not debugging Docker containers or refactoring legacy code, I'm an avid watch enthusiast (proud owner of a Citizen Promaster Sky, among others) and enjoy exploring the rich history and designations of fine cognac.</p>
+        </section>
+
+        <footer>
+            <p>&copy; 2026 Dobrosav Vlašković. Built with focus and clean code.</p>
+        </footer>
+    </div>
+
+    <script>
+        (() => {
+            // 1. Typing Effect in Terminal
+            try {
+                const typedEl = document.getElementById('typed-text');
+                if (typedEl) {
+                    const fullText = typedEl.textContent.trim();
+                    typedEl.textContent = '';
+                    let i = 0;
+
+                    const typeWriter = () => {
+                        if (i < fullText.length) {
+                            typedEl.textContent += fullText.charAt(i);
+                            i++;
+                            setTimeout(typeWriter, 15);
+                        }
+                    };
+                    setTimeout(typeWriter, 600);
+                }
+            } catch (e) {
+                console.error(e);
+            }
+
+            // 2. Animated Counters
+            try {
+                const counters = document.querySelectorAll('.metric-number');
+                const metricsSection = document.getElementById('metrics');
+                let animated = false;
+
+                const runCounters = () => {
+                    if (animated) return;
+                    animated = true;
+
+                    counters.forEach((counter) => {
+                        const target = Number(counter.dataset.target);
+                        const suffix = counter.dataset.suffix || '';
+                        const inc = Math.max(1, Math.ceil(target / 40));
+                        let current = 0;
+
+                        counter.textContent = '0' + suffix;
+
+                        const tick = () => {
+                            current = Math.min(target, current + inc);
+                            counter.textContent = current + suffix;
+                            if (current < target) {
+                                setTimeout(tick, 20);
+                            }
+                        };
+                        tick();
+                    });
+                };
+
+                if (metricsSection && 'IntersectionObserver' in window) {
+                    const observer = new IntersectionObserver((entries, obs) => {
+                        if (entries.some((entry) => entry.isIntersecting)) {
+                            runCounters();
+                            obs.disconnect();
+                        }
+                    }, { threshold: 0.1 });
+                    observer.observe(metricsSection);
+                } else {
+                    runCounters();
+                }
+            } catch (e) {
+                console.error(e);
+            }
+        })();
+    </script>
+</body>
+</html>
